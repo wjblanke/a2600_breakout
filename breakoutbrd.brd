@@ -1921,7 +1921,7 @@ design rules under a new name.</description>
 <element name="J1" library="a26board" package="BREAKOUT_BOARD" value="" x="36.83" y="50.8" smashed="yes" rot="MR0">
 <attribute name="VALUE" x="15.24" y="0" size="1.778" layer="28" rot="MR0"/>
 </element>
-<element name="U1" library="a26board" package="STM32F4XX_DEVEBOX" value="STM32F4XX" x="36.83" y="62.07" rot="R90"/>
+<element name="U1" library="a26board" package="STM32F4XX_DEVEBOX" value="STM32F4XX" x="36.83" y="61.9125" rot="R90"/>
 </elements>
 <signals>
 <signal name="GND">

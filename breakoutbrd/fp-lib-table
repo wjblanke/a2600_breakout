@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "breakoutbrd-import-fps") (type "KiCad") (uri "${KIPRJMOD}/breakoutbrd-import-fps.pretty") (options "kicad_import_cache=1") (descr ""))
+)
